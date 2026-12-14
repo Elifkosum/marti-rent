@@ -22,8 +22,10 @@ Martı Rent, kullanıcıların yat ve tekneleri inceleyebildiği, fiyatları kar
 Projeyi VS Code ile açıp index.html dosyasını Live Server ile çalıştırabilirsiniz.
 
 ## Bağlantılar
-- GitHub deposu: Henüz eklenmedi.
-- Canlı site: GitHub Pages yayını sonrasında eklenecek.
+## Bağlantılar
+
+- [GitHub Deposu](https://github.com/elifkosum/marti-rent)
+- [Canlı Web Sitesi](https://elifkosum.github.io/marti-rent/)
 
 ## Ekran görüntüleri
 ### Ana sayfa
