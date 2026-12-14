@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Martı Rent tekne rezervasyon sayfası">
+    <title>Rezervasyon | Martı Rent</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/logo.svg">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="Martı Rent Logo">
+                <span>Martı Rent</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="boats.html">Yat ve Tekneler</a>
+                <a href="reservation.html" class="active">Rezervasyon</a>
+                <a href="about.html">Hakkımızda</a>
+                <a href="contact.html">İletişim</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <div class="container">
+                <p class="small-title">DENİZE BİR ADIM DAHA</p>
+                <h1>Rezervasyon Oluştur</h1>
+                <p>Teknenizi seçin ve deniz yolculuğunuzu planlayın.</p>
+            </div>
+        </section>
+
+        <section class="container section reservation-layout">
+
+            <div class="form-box">
+
+                <h2>Kiralama Bilgileri</h2>
+
+                <form id="reservationForm" novalidate>
+
+                    <div class="form-group">
+                        <label for="boatSelect">Tekne Seçiniz</label>
+
+                        <select id="boatSelect" required>
+                            <option value="">Tekne seçiniz</option>
+                            <option value="premium">Martı Premium</option>
+                            <option value="blue">Martı Blue</option>
+                            <option value="wind">Martı Wind</option>
+                            <option value="royal">Martı Royal</option>
+                            <option value="sunset">Martı Sunset</option>
+                            <option value="ocean">Martı Ocean</option>
+                        </select>
+
+                        <small id="boatError" class="error-message"></small>
+                    </div>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="rentalDate">Kiralama Tarihi</label>
+                            <input type="date" id="rentalDate" required>
+                            <small id="dateError" class="error-message"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="rentalTime">Başlangıç Saati</label>
+                            <input type="time" id="rentalTime" value="10:00" required>
+                            <small id="timeError" class="error-message"></small>
+                        </div>
+
+                    </div>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="duration">Kiralama Süresi</label>
+
+                            <select id="duration">
+                                <option value="1">1 Saat</option>
+                                <option value="2">2 Saat</option>
+                                <option value="3">3 Saat</option>
+                                <option value="4">4 Saat</option>
+                                <option value="5">5 Saat</option>
+                                <option value="6">6 Saat</option>
+                                <option value="8">8 Saat</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guestCount">Kişi Sayısı</label>
+                            <input type="number" id="guestCount" min="1" max="20" value="1" required>
+                            <small id="guestError" class="error-message"></small>
+                        </div>
+
+                    </div>
+
+                    <h2>Kişisel Bilgiler</h2>
+
+                    <div class="form-group">
+                        <label for="fullName">Ad Soyad</label>
+                        <input type="text" id="fullName" placeholder="Adınız ve soyadınız" required>
+                        <small id="nameError" class="error-message"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-posta</label>
+                        <input type="email" id="email" placeholder="ornek@mail.com" required>
+                        <small id="emailError" class="error-message"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Telefon Numarası</label>
+                        <input type="tel" id="phone" placeholder="05XX XXX XX XX" required>
+                        <small id="phoneError" class="error-message"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">Eklemek İstediğiniz Not</label>
+                        <textarea id="notes" rows="4" placeholder="Özel istekleriniz..."></textarea>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <label>
+                            <input type="checkbox" id="terms" required>
+                            Bu işlemin örnek rezervasyon olduğunu kabul ediyorum.
+                        </label>
+
+                        <small id="termsError" class="error-message"></small>
+                    </div>
+
+                    <button type="submit" class="button full-button">
+                        Rezervasyon Oluştur
+                    </button>
+
+                    <p id="reservationSuccess" class="success-message" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+            <aside class="reservation-summary">
+
+                <h2>Rezervasyon Özeti</h2>
+
+                <div class="summary-icon">⚓</div>
+
+                <div class="summary-item">
+                    <span>Seçilen Tekne</span>
+                    <strong id="summaryBoat">Henüz seçilmedi</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Kişi Kapasitesi</span>
+                    <strong id="summaryCapacity">-</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Saatlik Ücret</span>
+                    <strong id="summaryPrice">0 TL</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Kiralama Süresi</span>
+                    <strong id="summaryDuration">1 Saat</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Kaptan Hizmeti</span>
+                    <strong>Dahil</strong>
+                </div>
+
+                <div class="summary-total">
+                    <span>Toplam Tutar</span>
+                    <strong id="totalPrice">0 TL</strong>
+                </div>
+
+                <p class="summary-note">
+                    Bu site eğitim amaçlı hazırlanmıştır.
+                    Gerçek rezervasyon ve ödeme alınmamaktadır.
+                </p>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="index.html" class="logo">
+                    <img src="images/logo.svg" alt="Martı Rent">
+                    <span>Martı Rent</span>
+                </a>
+
+                <p>Denizde özgürlüğün adresi.</p>
+            </div>
+
+            <div>
+                <h3>Hızlı Bağlantılar</h3>
+                <a href="boats.html">Yat ve Tekneler</a>
+                <a href="reservation.html">Rezervasyon</a>
+                <a href="contact.html">İletişim</a>
+            </div>
+
+            <div>
+                <h3>İletişim</h3>
+                <p>İstanbul, Türkiye</p>
+                <p>info@martirent.example</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Martı Rent | Tüm hakları saklıdır.
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

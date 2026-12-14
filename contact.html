@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Martı Rent iletişim sayfası">
+    <title>İletişim | Martı Rent</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/logo.svg">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="Martı Rent Logo">
+                <span>Martı Rent</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="boats.html">Yat ve Tekneler</a>
+                <a href="reservation.html">Rezervasyon</a>
+                <a href="about.html">Hakkımızda</a>
+                <a href="contact.html" class="active">İletişim</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <div class="container">
+                <p class="small-title">BİZE ULAŞIN</p>
+                <h1>İletişim</h1>
+                <p>
+                    Deniz yolculuğunuz hakkında merak ettiğiniz
+                    her şeyi bize sorabilirsiniz.
+                </p>
+            </div>
+        </section>
+
+        <section class="container section contact-layout">
+
+            <div class="contact-info">
+
+                <p class="small-title">İLETİŞİM BİLGİLERİ</p>
+
+                <h2>Birlikte Rotanızı Belirleyelim</h2>
+
+                <p>
+                    Kiralama seçenekleri, özel organizasyonlar ve
+                    rezervasyon hakkında bilgi almak için bizimle
+                    iletişime geçebilirsiniz.
+                </p>
+
+                <div class="contact-item">
+                    <span>📍</span>
+
+                    <div>
+                        <h3>Adres</h3>
+                        <p>Ataköy Marina, Bakırköy / İstanbul</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span>📞</span>
+
+                    <div>
+                        <h3>Telefon</h3>
+                        <p>0212 000 00 00</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span>✉️</span>
+
+                    <div>
+                        <h3>E-posta</h3>
+                        <p>info@martirent.example</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span>🕒</span>
+
+                    <div>
+                        <h3>Çalışma Saatleri</h3>
+                        <p>Pazartesi - Pazar</p>
+                        <p>09.00 - 22.00</p>
+                    </div>
+                </div>
+
+                <div class="contact-note">
+                    <h3>Özel Organizasyonlar</h3>
+                    <p>
+                        Doğum günü, yıl dönümü ve özel etkinlikler
+                        için kiralama seçeneklerimizi inceleyebilirsiniz.
+                    </p>
+
+                    <a href="boats.html" class="button">
+                        Teknelerimizi İnceleyin
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="form-box">
+
+                <h2>Bize Mesaj Gönderin</h2>
+
+                <form id="contactForm" novalidate>
+
+                    <div class="form-group">
+                        <label for="contactName">Ad Soyad</label>
+
+                        <input
+                            type="text"
+                            id="contactName"
+                            placeholder="Adınız ve soyadınız"
+                            required
+                        >
+
+                        <small id="contactNameError" class="error-message"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactEmail">E-posta</label>
+
+                        <input
+                            type="email"
+                            id="contactEmail"
+                            placeholder="ornek@mail.com"
+                            required
+                        >
+
+                        <small id="contactEmailError" class="error-message"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactPhone">Telefon</label>
+
+                        <input
+                            type="tel"
+                            id="contactPhone"
+                            placeholder="05XX XXX XX XX"
+                            required
+                        >
+
+                        <small id="contactPhoneError" class="error-message"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactSubject">Konu</label>
+
+                        <select id="contactSubject" required>
+                            <option value="">Konu seçiniz</option>
+                            <option value="kiralama">Tekne Kiralama</option>
+                            <option value="rezervasyon">Rezervasyon</option>
+                            <option value="organizasyon">Özel Organizasyon</option>
+                            <option value="fiyat">Fiyat Bilgisi</option>
+                            <option value="diger">Diğer</option>
+                        </select>
+
+                        <small id="contactSubjectError" class="error-message"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactMessage">Mesajınız</label>
+
+                        <textarea
+                            id="contactMessage"
+                            rows="5"
+                            placeholder="Mesajınızı buraya yazınız..."
+                            required
+                        ></textarea>
+
+                        <small id="contactMessageError" class="error-message"></small>
+                    </div>
+
+                    <button type="submit" class="button full-button">
+                        Mesajı Gönder
+                    </button>
+
+                    <p id="contactSuccess" class="success-message" aria-live="polite"></p>
+
+                    <p class="summary-note">
+                        Bu form eğitim amaçlıdır. Gerçek mesaj gönderimi yapılmaz.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <section class="services-section">
+
+            <div class="container section">
+
+                <div class="section-heading">
+                    <p class="small-title">MERAK EDİLENLER</p>
+                    <h2>Sıkça Sorulan Sorular</h2>
+                </div>
+
+                <div class="faq-list">
+
+                    <details class="faq-item">
+                        <summary>Tekne kiralama ücretine kaptan dahil mi?</summary>
+                        <p>
+                            Örnek kiralama fiyatlarımıza kaptan hizmeti dahildir.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>En az kaç saat tekne kiralayabilirim?</summary>
+                        <p>
+                            Teknelerimizi en az 1 saat olmak üzere
+                            farklı sürelerde kiralayabilirsiniz.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Teknelerde özel etkinlik düzenlenebilir mi?</summary>
+                        <p>
+                            Doğum günü, yıl dönümü ve özel kutlamalar
+                            için uygun tekne seçenekleri bulunmaktadır.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Rezervasyon nasıl oluşturulur?</summary>
+                        <p>
+                            Rezervasyon sayfasından tekne, tarih,
+                            kişi sayısı ve kiralama süresi seçilebilir.
+                            Sistem toplam ücreti otomatik hesaplar.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Bu site üzerinden gerçek ödeme yapılabilir mi?</summary>
+                        <p>
+                            Hayır. Martı Rent eğitim amaçlı hazırlanmış
+                            bir web programlama projesidir.
+                        </p>
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="index.html" class="logo">
+                    <img src="images/logo.svg" alt="Martı Rent">
+                    <span>Martı Rent</span>
+                </a>
+
+                <p>Denizde özgürlüğün adresi.</p>
+            </div>
+
+            <div>
+                <h3>Hızlı Bağlantılar</h3>
+                <a href="boats.html">Yat ve Tekneler</a>
+                <a href="reservation.html">Rezervasyon</a>
+                <a href="contact.html">İletişim</a>
+            </div>
+
+            <div>
+                <h3>İletişim</h3>
+                <p>İstanbul, Türkiye</p>
+                <p>info@martirent.example</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Martı Rent | Tüm hakları saklıdır.
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
